@@ -1,2 +1,5 @@
-Welcome to the BattleShip wiki!
-![1](http://s61.radikal.ru/i171/1504/72/fe3ac154ab92.png)![5](http://s011.radikal.ru/i315/1504/ec/12a20130d4c0.png)
+![1](http://s018.radikal.ru/i519/1504/a6/60df5695e93a.png)
+![2](http://s56.radikal.ru/i151/1504/57/4df2b4df6883.png)
+![3](http://s017.radikal.ru/i417/1504/67/5d96794e4fb4.png)
+![4](http://s56.radikal.ru/i151/1504/79/181c56ab8773.png)
+![5](http://s019.radikal.ru/i627/1504/c8/cc6a7f4bcba6.png)
